@@ -1,0 +1,17 @@
+name: Tell us your idea
+description: A new pal, a toy, a colour or anything else
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+      placeholder: A red panda that rolls over
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: How should it look or move?
+      description: You can leave this empty. A picture helps too.

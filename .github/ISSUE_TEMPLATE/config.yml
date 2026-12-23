@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://readme-pals-app.vercel.app/docs
+    about: How to add a pal and change it. Look here first.

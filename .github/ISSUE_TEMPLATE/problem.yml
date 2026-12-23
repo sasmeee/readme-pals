@@ -1,0 +1,25 @@
+name: Something is wrong
+description: A pal does not show, or it looks broken
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you see?
+      description: A screenshot helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: line
+    attributes:
+      label: The line you pasted
+      placeholder: <img src="https://readme-pals-app.vercel.app/api?pal=ginger" width="100%" />
+      render: html
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Link to your README
+      description: You can leave this empty.

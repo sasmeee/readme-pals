@@ -70,7 +70,7 @@ With no background, a pal fits both light and dark GitHub.
 
 ## Your ideas
 
-Want a new pal, or did you find a problem? [Tell us here](https://github.com/sasmeee/readme-pals/issues/new).
+Want a new pal, or did you find a problem? [Tell us here](https://github.com/sasmeee/readme-pals/issues/new/choose).
 
 If you like it, a star helps other people find it.
 
