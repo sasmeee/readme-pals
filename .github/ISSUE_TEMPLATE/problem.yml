@@ -14,7 +14,7 @@ body:
     id: line
     attributes:
       label: The line you pasted
-      placeholder: <img src="https://readme-pals-app.vercel.app/api?pal=ginger" width="100%" />
+      placeholder: <img src="https://pals.sasmee.dev/api?pal=ginger" width="100%" />
       render: html
     validations:
       required: true
