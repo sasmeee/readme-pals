@@ -2,7 +2,7 @@
 
 # <img src=".github/logo.svg" width="40" height="40" align="top" alt="" /> Readme Pals
 
-A small pixel pal for your GitHub README. It walks, says hi, plays and naps.
+An animated pixel pet for your GitHub README. It walks, says hi, plays and naps.
 
 No account and nothing to install. It is only a link.
 
